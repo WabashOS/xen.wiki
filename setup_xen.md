@@ -86,7 +86,7 @@ Changes/notes to the official guide:
 The following is based on Xen 4.4 (the version used for the gang scheduler) being built on Ubuntu 16.04.
 
 ## Prereqs:
-For ubuntu, run the following:
+### Ubuntu
 
 This should be enough (but might not be):
 ```
@@ -95,6 +95,13 @@ sudo apt-get install -y zlib-dev python-dev libncurses-dev openssl-dev uuid-dev 
  bcc iasl gcc-multilib texinfo`z`
 ```
 
+### Arch
+You will need to enable the multilib repo in /etc/pacman.conf before proceeding. It is assumed python was installed with the "base-devel" group.
+
+```
+pacman -S dev86 zlib python 
+
+###Juan Recommendation
 Juan uses this, I'm still working out the minimal set:
 ```
 sudo apt-get install libglib2.0-dev libyajl-dev libaio1 libaio-dev uuid-dev \
