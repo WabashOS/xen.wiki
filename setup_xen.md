@@ -96,10 +96,15 @@ sudo apt-get install -y zlib-dev python-dev libncurses-dev openssl-dev uuid-dev 
 ```
 
 ### Arch
-You will need to enable the multilib repo in /etc/pacman.conf before proceeding. It is assumed python was installed with the "base-devel" group.
 
+* Extra Repos: You will need to enable the multilib repo in /etc/pacman.conf before proceeding. It is assumed python was installed with the "base-devel" group.
+* Python Version: Xen only supports python2. If you install the default "python" package, it will be version 3 (and ./configure will fail with no explanation). To deal with this you must pass "PYTHON=/usr/bin/python2" to ./configure and make commands.
+* GCC Version: Xen doesn't support gcc6 (specifically, ipxe doesn't). You must install gcc 5 "sudo pacman -S gcc5" and tell make to use it "make ... CC=gcc-5"
+
+#### Packages
 ```
-pacman -S dev86 zlib python 
+pacman -S dev86 zlib python2 iasl pixman yajl
+```
 
 ###Juan Recommendation
 Juan uses this, I'm still working out the minimal set:
