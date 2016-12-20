@@ -9,3 +9,4 @@ By default Arch won't start the needed xen services. I'm not sure how to make th
 
     #!/bin/bash
     sudo systemctl start xenstored xenconsoled xendomains xen-init-dom0
+    sudo systemctl start libvirtd
