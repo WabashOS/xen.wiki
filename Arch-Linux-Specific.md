@@ -10,3 +10,6 @@ By default Arch won't start the needed xen services. I'm not sure how to make th
     #!/bin/bash
     sudo systemctl start xenstored xenconsoled xendomains xen-init-dom0
     sudo systemctl start libvirtd
+
+# Xen Boot Parameters
+For some reason arch ignores GRUB_CMDLINE_XEN in /etc/default/grub. To change Xen boot parameters you must instead add them to XEN_HYPERVISOR_CMDLINE in /etc/xen/grub.conf ... obviously...
