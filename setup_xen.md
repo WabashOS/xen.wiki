@@ -90,9 +90,9 @@ The following is based on Xen 4.4 (the version used for the gang scheduler) bein
 
 This should be enough (but might not be):
 ```
-sudo apt-get install -y zlib-dev python-dev libncurses-dev openssl-dev uuid-dev \
+sudo apt-get install -y python-dev libncurses-dev libssl-dev uuid-dev \
  libyajl-dev libaio-dev libglib2.0-dev libpixman-1-dev gettext markdown bin86 \
- bcc iasl gcc-multilib texinfo`z`
+ bcc iasl gcc-multilib texinfo 
 ```
 
 ### Arch
